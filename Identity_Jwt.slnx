@@ -1,0 +1,3 @@
+﻿<Solution>
+  <Project Path="Identity_Jwt\Identity_Jwt.csproj" Type="Classic C#" />
+</Solution>
